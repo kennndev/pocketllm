@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/health", "destination": "/api/health" },
+    { "source": "/models", "destination": "/api/models" },
+    { "source": "/download-model/:id", "destination": "/api/download-model/:id" },
+    { "source": "/download-model-direct/:id", "destination": "/api/download-model-direct/:id" }
+  ]
+}
